@@ -14,7 +14,7 @@ import modules as m
 if __name__ == "__main__":
   bot1 = m.bot(map)
   print(f"{bot1.x} {bot1.y}")
-  print(f"{bot1.t()}")
   print(f"{bot1.u()}")
+  print(f"{bot1.d()}")
   print(f"{bot1.l()}")
   print(f"{bot1.r()}")

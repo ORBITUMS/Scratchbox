@@ -9,7 +9,7 @@ class bot:
     self.x, self.y = search(map)  
     self.map = map
 
-  def t(self):
+  def u(self):
     res = 0
     while self.map[self.y - res - 1][self.x] == 0:
       res += 1
@@ -17,7 +17,7 @@ class bot:
         break
     return res 
   
-  def u(self):
+  def d(self):
     res = 0
     while self.map[self.y + res + 1][self.x] == 0:
       res += 1
