@@ -1,5 +1,15 @@
 import sys
 
+def create_map_coins(map: list[list[int]]) -> None:
+  global map_coins
+  map_coins = map
+  for y in range(len(map)):
+    for x in range(len(map[y])):
+      if map[y][x] >0:
+        map[y][x] = 0
+  
+
+
 def search(map: list[int], sn: int) -> tuple[int, int]:
   for my in range(len(map)):
     for mx in range(len(map[my])):
